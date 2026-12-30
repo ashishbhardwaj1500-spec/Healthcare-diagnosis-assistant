@@ -1,0 +1,17 @@
+model,split,input,top1,top3,macro_f1,train_seconds
+Majority baseline,Validation,Full,0.0676,0.186,0.0026,0.4
+Majority baseline,Validation,Hidden,0.0676,0.186,0.0026,0.4
+Majority baseline,Test,Full,0.0674,0.1845,0.0026,0.4
+Majority baseline,Test,Hidden,0.0674,0.1845,0.0026,0.4
+Naive Bayes,Validation,Full,0.9966,1.0,0.9962,2.5
+Naive Bayes,Validation,Hidden,0.7482,0.8534,0.7375,2.5
+Naive Bayes,Test,Full,0.997,1.0,0.9966,2.5
+Naive Bayes,Test,Hidden,0.7508,0.8553,0.7453,2.5
+Logistic Regression,Validation,Full,0.9966,1.0,0.9957,80.6
+Logistic Regression,Validation,Hidden,0.8601,0.9497,0.8516,80.6
+Logistic Regression,Test,Full,0.9971,1.0,0.9966,80.6
+Logistic Regression,Test,Hidden,0.8602,0.9512,0.8533,80.6
+Random Forest,Validation,Full,0.9959,1.0,0.9931,49.8
+Random Forest,Validation,Hidden,0.8474,0.9457,0.8315,49.8
+Random Forest,Test,Full,0.9964,1.0,0.9949,49.8
+Random Forest,Test,Hidden,0.8486,0.9475,0.8323,49.8
