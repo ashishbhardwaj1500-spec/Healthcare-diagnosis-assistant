@@ -6,7 +6,7 @@ A Streamlit app that takes age, sex and symptoms and shows the three most likely
 
 > **Medical disclaimer:** This is an educational demo trained on synthetic patients. It has not been validated on real patients and is not a medical diagnosis. Always consult a qualified doctor.
 
-**Live app:** _add the link after deployment_
+**Live app:** (https://healthcare-diagnosis-assistant.streamlit.app/)
 
 ## Features
 
